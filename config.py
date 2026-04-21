@@ -1,0 +1,5 @@
+OPENROUTER_API_KEY = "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"
+
+EMBEDDING_MODEL = "BAAI/bge-base-en-v1.5"
+
+DEFAULT_MODEL = "openai/gpt-5-mini"
